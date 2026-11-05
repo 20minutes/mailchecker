@@ -20,6 +20,11 @@ describe('Node', () => {
     isValid('ok@hotmail.com')
   })
 
+  it('accepts apleo.com, removed upstream as a false positive', () => {
+    isValid('ok@apleo.com')
+    isValid('ok@sub.apleo.com')
+  })
+
   it('rejects invalid emails', () => {
     isInvalid(undefined)
     isInvalid(null)
