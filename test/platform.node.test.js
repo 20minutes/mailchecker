@@ -25,6 +25,11 @@ describe('Node', () => {
     isValid('ok@sub.apleo.com')
   })
 
+  it('accepts videoproc.com, removed upstream as a false positive', () => {
+    isValid('ok@videoproc.com')
+    isValid('ok@sub.videoproc.com')
+  })
+
   it('rejects invalid emails', () => {
     isInvalid(undefined)
     isInvalid(null)
