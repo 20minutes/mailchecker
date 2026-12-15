@@ -13,14 +13,14 @@ No npm release is required. The repository uses its own Yarn cache to prevent Gi
 ## Usage
 
 ```js
-const MailChecker = require('mailchecker');
+const MailChecker = require('mailchecker')
 
-MailChecker.isValid('hello@gmail.com'); // true
-MailChecker.isValid('hello@yopmail.com'); // false
-MailChecker.isValid('not-an-email'); // false
+MailChecker.isValid('hello@gmail.com') // true
+MailChecker.isValid('hello@yopmail.com') // false
+MailChecker.isValid('not-an-email') // false
 
-MailChecker.addCustomDomains(['disposable.example']);
-MailChecker.blacklist(); // Set of blocked domains
+MailChecker.addCustomDomains(['disposable.example'])
+MailChecker.blacklist() // Set of blocked domains
 ```
 
 Requires Node.js 24 or newer. CommonJS and TypeScript declarations are included. The runtime has no external dependencies.
