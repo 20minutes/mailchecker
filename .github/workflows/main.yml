@@ -2,9 +2,9 @@ name: CI
 
 on:
   push:
-    branches: [ master, more-emails ]
+    branches: [master, more-emails]
   pull_request:
-    branches: [ master, more-emails ]
+    branches: [master, more-emails]
   workflow_dispatch:
 
 jobs:
@@ -17,12 +17,12 @@ jobs:
       - name: Setup Node.js environment
         uses: actions/setup-node@v7
         with:
-          node-version-file: '.nvmrc'
+          node-version-file: ".nvmrc"
           cache: yarn
 
       - name: Install
         run: yarn install --no-progress --frozen-lockfile
-      
+
       - name: Lint
         run: yarn lint:ci
 
